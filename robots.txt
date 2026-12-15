@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://karmelita0.github.io/nori-demo/sitemap.xml
